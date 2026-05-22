@@ -10,7 +10,6 @@
 
 ## 🎓 Academic Context
 This project was developed as the final assignment for the Mobile Applications course at **Poznań University of Technology** (Faculty of Control, Robotics and Electrical Engineering). 
-* **Final Grade:** 5.0 (100% max score)
 * **Goal:** Design and implement a robust, production-ready mobile architecture for an IoT hardware ecosystem.
 
 ---
