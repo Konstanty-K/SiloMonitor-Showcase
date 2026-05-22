@@ -16,12 +16,11 @@ This project was developed as the final assignment for the Mobile Applications c
 
 ## 📸 App Preview
 
-*(Upload your screenshots to GitHub and replace these placeholder links!)*
-
 <div align="center">
-  <img src="link_to_your_dashboard_screenshot.jpg" width="250" alt="Dashboard Screen"/>
-  <img src="link_to_your_qr_scanner_screenshot.jpg" width="250" alt="QR Scanner Screen"/>
-  <img src="link_to_your_dark_mode_screenshot.jpg" width="250" alt="Dark Mode Screen"/>
+  <img src="images/login_screen.png" width="250" alt="Login Screen"/>
+  <img src="images/dev_panel.png" width="250" alt="R&D Developer Panel"/>
+  <img src="images/hot_silo_matrix.png" width="250" alt="Silo Matrix Alert Scenario"/>
+  <img src="images/standard-silo_matrix.png" width="250" alt="Standard Silo Matrix"/>
 </div>
 
 ---
