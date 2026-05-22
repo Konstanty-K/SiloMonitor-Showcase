@@ -17,10 +17,10 @@ This project was developed as the final assignment for the Mobile Applications c
 ## 📸 App Preview
 
 <div align="center">
-  <img src="images/login_screen.jpg" width="250" alt="Login Screen"/>
-  <img src="images/dev_panel.jpg" width="250" alt="R&D Developer Panel"/>
-  <img src="images/hot_silo_matrix.jpg" width="250" alt="Silo Matrix Alert Scenario"/>
-  <img src="images/common_silo_matrix.jpg" width="250" alt="Standard Silo Matrix"/>
+  <img src="images/login_screen.jpg" width="216" alt="Login Screen"/>
+  <img src="images/dev_panel.jpg" width="216" alt="R&D Developer Panel"/>
+  <img src="images/hot_silo_matrix.jpg" width="216" alt="Silo Matrix Alert Scenario"/>
+  <img src="images/common_silo_matrix.jpg" width="216" alt="Standard Silo Matrix"/>
 </div>
 
 ---
